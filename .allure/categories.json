@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Test Infrastructure Failure",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*",
+    "traceRegex": ".*TimeoutError.*|.*page.*closed.*|.*Target.*closed.*"
+  },
+  {
+    "name": "Navigation Timeout",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*Timeout.*exceeded.*|.*waiting for.*|.*locator.*"
+  },
+  {
+    "name": "Assertion Error",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*expect.*received.*|.*Expected.*|.*AssertionError.*"
+  },
+  {
+    "name": "Test Skipped",
+    "matchedStatuses": ["skipped"]
+  }
+]

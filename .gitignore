@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Playwright output
+.allure/results/*
+.allure/playwright-artifacts/*
+!.allure/results/.gitkeep
+!.allure/playwright-artifacts/.gitkeep
+
+# Allure report (generated, not committed — except history for trend tracking)
+.allure/report/*
+!.allure/report/history/
+!.allure/report/.gitkeep
+
+# Allure locks
+.locks/
+
+# Test plan (generated, not committed)
+testplan.json
+
+# Storage state — contains session cookies, do not commit
+state/*.json
+!state/.gitkeep
+
+# Environment variables (contains secrets)
+.env
+
+# TypeScript
+*.tsbuildinfo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/settings.json
