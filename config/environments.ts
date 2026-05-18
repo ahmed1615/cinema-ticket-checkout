@@ -73,8 +73,38 @@ export const exampleEnvironments = {
       cookieBanners: true,
     },
   },
+  preprodSpain: {
+    baseUrl: "https://preprod-web.ocgtest.es/",
+    region: "es",
+    locale: "es-ES",
+    timeouts: {
+      pageLoad: 30000,
+      element: 10000,
+      modal: 15000,
+    },
+    features: {
+      analytics: false,
+      promotionalModals: false,
+      cookieBanners: true,
+    },
+  },
+  preprodUK: {
+    baseUrl: "https://preprod-web.ocgtest.uk/", //we don't have acess so far
+    region: "en",
+    locale: "en-GB",
+    timeouts: {
+      pageLoad: 30000,
+      element: 10000,
+      modal: 15000,
+    },
+    features: {
+      analytics: false,
+      promotionalModals: false,
+      cookieBanners: true,
+    },
+  },
   staging: {
-    baseUrl: "https://staging.your-app.com", // replace with your staging URL
+    baseUrl: "https://staging.your-app.com", 
     region: "en",
     locale: "en-US",
     timeouts: {
