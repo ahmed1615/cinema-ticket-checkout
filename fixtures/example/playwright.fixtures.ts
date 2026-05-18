@@ -76,6 +76,11 @@ export const test = base.extend<ExampleFixtures>({
     const footer = new FooterPage(page);
     await use(footer);
   },
+
+  cinemaBooking: async ({ page }, use) => {
+    const cinemaBooking = new CinemaBookingPage(page);
+    await use(cinemaBooking);
+  },
 });
 
 export { expect } from "@playwright/test";

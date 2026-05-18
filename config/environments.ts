@@ -73,6 +73,7 @@ export const exampleEnvironments = {
       cookieBanners: true,
     },
   },
+<<<<<<< HEAD
   preprodSpain: {
     baseUrl: "https://preprod-web.ocgtest.es/",
     region: "es",
