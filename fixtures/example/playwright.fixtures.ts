@@ -25,8 +25,10 @@ type ExampleFixtures = {
   webActions: WebActions;
   /** Home page Page Object */
   homePage: HomePagePage;
+
   /** Footer Page Object */
   footer: FooterPage;
+
   /** Cinema booking Page Object */
   cinemaBooking: CinemaBookingPage;
 };
