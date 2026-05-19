@@ -14,6 +14,7 @@ import type { Page } from "@playwright/test";
 import { expect } from "@playwright/test";
 import { allure } from "allure-playwright";
 import type { HomePageData } from "./homePage.data";
+import { homePageSelectors } from "../../../pageObjectsManagers/example/homePage/homePage.selectors";
 
 export class HomePageAssertions {
   constructor(private readonly page: Page) {}
@@ -83,6 +84,49 @@ export class HomePageAssertions {
     await allure.step("[ASSERT] Get Started button is visible", async () => {
       const button = this.page.locator("a.getStarted_Sjon").first();
       await expect(button).toBeVisible();
+    });
+  }
+
+  async expectQuickNavigatorDateButtonDisabled(): Promise<void> {
+    await allure.step("[ASSERT] Fecha dropdown button is disabled", async () => {
+      const dateButton = this.page.locator(
+        homePageSelectors.quickNavigatorDateButton,
+      );
+      await expect(dateButton).toBeVisible({ timeout: 30000 });
+      await expect(dateButton).toBeDisabled();
+      await expect(dateButton).toHaveAttribute("aria-disabled", "true");
+    });
+  }
+
+  async expectQuickNavigatorSessionsButtonDisabled(): Promise<void> {
+    await allure.step("[ASSERT] Sesiones dropdown button is disabled", async () => {
+      const sessionsButton = this.page.locator(
+        homePageSelectors.quickNavigatorSessionsButton,
+      );
+      await expect(sessionsButton).toBeVisible({ timeout: 30000 });
+      await expect(sessionsButton).toBeDisabled();
+      await expect(sessionsButton).toHaveAttribute("aria-disabled", "true");
+    });
+  }
+
+  async expectSelectMovieCinemaMessageVisible(data: HomePageData): Promise<void> {
+    await allure.step("[ASSERT] Select movie/cinema message is visible", async () => {
+      const message = this.page.locator(
+        homePageSelectors.quickNavigatorSelectMovieCinemaMessage,
+      );
+      await expect(message).toBeVisible({ timeout: 30000 });
+      await expect(message).toContainText(data.selectMovieCinemaValidationText);
+    });
+  }
+
+  async expectQuickNavigatorBuyTicketsButtonEnabled(): Promise<void> {
+    await allure.step("[ASSERT] Buy Tickets button is enabled", async () => {
+      const buyTicketsButton = this.page.locator(
+        homePageSelectors.quickNavigatorBuyTicketsButton,
+      );
+      await expect(buyTicketsButton).toBeVisible({ timeout: 30000 });
+      await expect(buyTicketsButton).toBeEnabled();
+      await expect(buyTicketsButton).toHaveAttribute("aria-disabled", "false");
     });
   }
 }

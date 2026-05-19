@@ -64,6 +64,26 @@ test.describe("Home Page — Navigation", () => {
       await test.expect(page).toHaveURL(/\/docs\//);
     },
   );
+
+  test(
+    "Home Page · Spain · Fecha and Sesiones are disabled before selecting movie/cinema",
+    { tag: [Tags.smoke, Tags.validation, Tags.navigation, Tags.example] },
+    async ({ homePage, page }) => {
+      await allure.story("Spain quick navigator validation state");
+
+      const data = getHomePageData("preprodSpain");
+      const assertions = new HomePageAssertions(page);
+
+      await homePage.navigateToHome("preprodSpain");
+      await assertions.expectQuickNavigatorDateButtonDisabled();
+      await assertions.expectQuickNavigatorSessionsButtonDisabled();
+
+      await homePage.clickQuickNavigatorBuyTicketsButton();
+      await assertions.expectSelectMovieCinemaMessageVisible(data);
+      await homePage.clickNotificationCloseButton();
+      await assertions.expectQuickNavigatorBuyTicketsButtonEnabled();
+    },
+  );
 });
 
 /**

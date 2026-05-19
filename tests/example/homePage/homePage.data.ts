@@ -20,6 +20,8 @@ export interface HomePageData {
   heroHeadingContains: string;
   /** Expected page title */
   pageTitle: string;
+  /** Validation text shown when movie/cinema is not selected */
+  selectMovieCinemaValidationText: string;
 }
 
 /**
@@ -41,5 +43,6 @@ export function getHomePageData(env?: string): HomePageData {
     url: home,
     heroHeadingContains: "Playwright",
     pageTitle: "Playwright",
+    selectMovieCinemaValidationText: "Selecciona película / cine",
   };
 }
