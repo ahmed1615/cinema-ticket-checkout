@@ -44,7 +44,7 @@ export interface EnvironmentConfig {
  */
 export const exampleEnvironments = {
   production: {
-    baseUrl: "https://playwright.dev",
+    baseUrl: "https://preprod-web.ocgtest.es/",
     region: "en",
     locale: "en-US",
     timeouts: {
