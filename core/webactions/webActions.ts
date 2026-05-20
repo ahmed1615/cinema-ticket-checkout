@@ -58,6 +58,52 @@ export class WebActions {
   }
 
   /**
+   * Press a key using the keyboard.
+   *
+   * @param {string} key - Key to press, e.g. 'Escape' or 'Enter'
+   */
+  async press(key: string): Promise<void> {
+    await step(`[ACT] Press key | Key=${key}`, async () => {
+      await this.page.keyboard.press(key);
+    });
+  }
+
+  /**
+   * Clear the value of an input field.
+   *
+   * @param {string} selector - CSS selector for the input field
+   * @param {string} [targetName] - Optional logical name for Allure reporting
+   */
+  async clear(selector: string, targetName?: string): Promise<void> {
+    const target = targetName || selector;
+    await step(`[ACT] Clear | Target=${target}`, async () => {
+      await this.page.locator(selector).fill("");
+    });
+  }
+
+  /**
+   * Get the current page title.
+   */
+  async getPageTitle(): Promise<string> {
+    return await this.page.title();
+  }
+
+  /**
+   * Get the current page URL.
+   */
+  async getPageUrl(): Promise<string> {
+    return this.page.url();
+  }
+
+  /**
+   * Get all elements matching the selector as an array of Locators.
+   * Alias for getAllElements.
+   */
+  async getElements(selector: string): Promise<Locator[]> {
+    return await this.getAllElements(selector);
+  }
+
+  /**
    * Updates the page context to a new page (used for handling new tabs/windows).
    *
    * @param {Page} newPage - The new page to switch context to
@@ -275,8 +321,11 @@ export class WebActions {
    * const heading = await webActions.getText('.hero-title');
    * ```
    */
-  async getText(selector: string): Promise<string> {
-    return (await this.page.locator(selector).textContent()) || "";
+  async getText(selector: string | Locator): Promise<string> {
+    if (typeof selector === "string") {
+      return (await this.page.locator(selector).textContent()) || "";
+    }
+    return (await selector.textContent()) || "";
   }
 
   /**
