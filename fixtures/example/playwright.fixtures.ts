@@ -18,7 +18,8 @@ import { createContext } from "../shared/contextFactory";
 import { getExampleConfig } from "../../config/environments";
 import { HomePagePage } from "../../pageObjectsManagers/example/homePage/homePage.page";
 import { CinemaBookingPage } from "../../pageObjectsManagers/example/cinemaBooking/cinemaBooking.page";
-import { SeatPickerPage } from "@pageObjects/example/seatPicker/seatPicker.page";
+import { SeatPickerPage } from "@pageObjects/spain/elegirAsiento/seatPicker.page";
+import { PromocionesPage } from "@pageObjects/spain/promociones/promociones.page";
 
 type ExampleFixtures = {
   /** Raw WebActions wrapper — inject when you need low-level browser control */
@@ -29,6 +30,8 @@ type ExampleFixtures = {
   cinemaBooking: CinemaBookingPage;
   /** Seat picker Page Object */
   seatPicker: SeatPickerPage;
+  /** Promotions page Page Object */
+  promotionsPage: PromocionesPage;
 };
 
 export const test = base.extend<ExampleFixtures>({
