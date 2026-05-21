@@ -74,6 +74,11 @@ export const test = base.extend<ExampleFixtures>({
     const seatPicker = new SeatPickerPage(page);
     await use(seatPicker);
   },
+
+  promotionsPage: async ({ page }, use) => {
+    const promotionsPage = new PromocionesPage(page);
+    await use(promotionsPage);
+  }
 });
 
 export { expect } from "@playwright/test";
