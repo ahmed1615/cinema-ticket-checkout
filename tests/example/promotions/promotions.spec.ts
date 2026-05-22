@@ -19,6 +19,66 @@ test.beforeEach(async ({ }, testInfo) => {
 
 test.describe("Promotions - Spain", () => {
     test(
+        "TC-39 Promotions Page - Validate CTA Visibility",
+        { tag: [Tags.smoke, Tags.e2e, Tags.validation, Tags.example] },
+        async ({ page }) => {
+            await allure.story("Promotions CTA visibility");
+
+            await page.goto(getPromotionsPageData().url);
+            const promotionsAssertions = new PromotionsPageAssertions(page);
+
+            await promotionsAssertions.expectOffersExist();
+            await promotionsAssertions.expectEveryOfferCTAButtonVisible();
+        },
+    );
+
+    test(
+        "TC-40 Promotions Page - Validate CTA Navigation",
+        { tag: [Tags.e2e, Tags.navigation, Tags.validation, Tags.example] },
+        async ({ page }) => {
+            await allure.story("Promotions CTA navigation");
+
+            await page.goto(getPromotionsPageData().url);
+            const promotionsAssertions = new PromotionsPageAssertions(page);
+
+            await promotionsAssertions.expectOffersExist();
+            await promotionsAssertions.expectFirstOfferCTANavigates();
+        },
+    );
+
+    test(
+        "TC-41 Promotions Page - Validate Date Format",
+        { tag: [Tags.e2e, Tags.validation, Tags.example] },
+        async ({ page }) => {
+            await allure.story("Promotions offer expiry date format");
+
+            const promotionsData = getPromotionsPageData();
+            const promotionsAssertions = new PromotionsPageAssertions(page);
+
+            await page.goto(promotionsData.url);
+
+            await promotionsAssertions.expectOffersExist();
+            await promotionsAssertions.expectEveryOfferExpiryDateFormat(
+                promotionsData.expiryDateFormats,
+            );
+        },
+    );
+
+    test(
+        "TC-43 Promotions Page - Validate Category Navigation",
+        { tag: [Tags.e2e, Tags.navigation, Tags.validation, Tags.example] },
+        async ({ page }) => {
+            await allure.story("Promotions category navigation");
+
+            await page.goto(getPromotionsPageData().url);
+            const promotionsAssertions = new PromotionsPageAssertions(page);
+
+            await promotionsAssertions.expectFiltersSectionVisible();
+            await promotionsAssertions.expectCategoryFilterNavigation();
+        },
+    );
+
+    test(
         "Promotions · Spain · Validate promotions page is loaded",
         { tag: [Tags.smoke, Tags.e2e, Tags.validation, Tags.example] },
         async ({ page }) => {
