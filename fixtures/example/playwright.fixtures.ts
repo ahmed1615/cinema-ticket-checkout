@@ -17,12 +17,15 @@ import { WebActions } from "../../core/webactions/webActions";
 import { createContext } from "../shared/contextFactory";
 import { getExampleConfig } from "../../config/environments";
 import { HomePagePage } from "../../pageObjectsManagers/example/homePage/homePage.page";
+import { CinemaBookingPage } from "../../pageObjectsManagers/example/cinemaBooking/cinemaBooking.page";
 
 type ExampleFixtures = {
   /** Raw WebActions wrapper — inject when you need low-level browser control */
   webActions: WebActions;
   /** Home page Page Object */
   homePage: HomePagePage;
+  /** Cinema booking Page Object */
+  cinemaBooking: CinemaBookingPage;
 };
 
 export const test = base.extend<ExampleFixtures>({
@@ -54,6 +57,11 @@ export const test = base.extend<ExampleFixtures>({
   homePage: async ({ page }, use) => {
     const homePage = new HomePagePage(page);
     await use(homePage);
+  },
+
+  cinemaBooking: async ({ page }, use) => {
+    const cinemaBooking = new CinemaBookingPage(page);
+    await use(cinemaBooking);
   },
 });
 
