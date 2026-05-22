@@ -19,4 +19,34 @@ export class ProgramasPage {
       );
     });
   }
+
+  async getHeroSectionTitle(): Promise<string> {
+    return await this.webActions.getText(programasSelectors.heroSectionTitle);
+  }
+
+  async getProgramsSectionTitle(): Promise<string> {
+    return await this.webActions.getText(programasSelectors.programsSectionTitle);
+  }
+
+  async clickMyCinesaProgram(): Promise<void> {
+    await allure.step("[ACT] Click myCINESA program button", async () => {
+      await this.webActions.click(
+        programasSelectors.myCinesaProgramButton,
+        "myCinesaProgramButton",
+      );
+    });
+  }
+
+  async clickUnlimitedProgram(): Promise<void> {
+    await allure.step("[ACT] Click unlimited program button", async () => {
+      await this.webActions.click(
+        programasSelectors.unlimitedProgramButton,
+        "unlimitedProgramButton",
+      );
+    });
+  }
+
+  async isProgramasNavigationActive(): Promise<boolean> {
+    return await this.webActions.isVisible(programasSelectors.activeHeaderLink);
+  }
 }
