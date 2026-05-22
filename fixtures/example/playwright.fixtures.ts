@@ -25,10 +25,8 @@ type ExampleFixtures = {
   webActions: WebActions;
   /** Home page Page Object */
   homePage: HomePagePage;
-
   /** Footer Page Object */
   footer: FooterPage;
-
   /** Cinema booking Page Object */
   cinemaBooking: CinemaBookingPage;
 };
@@ -72,6 +70,11 @@ export const test = base.extend<ExampleFixtures>({
   cinemaBooking: async ({ page }, use) => {
     const cinemaBooking = new CinemaBookingPage(page);
     await use(cinemaBooking);
+  },
+
+  footer: async ({ page }, use) => {
+    const footer = new FooterPage(page);
+    await use(footer);
   },
 });
 
