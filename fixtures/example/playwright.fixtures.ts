@@ -16,6 +16,7 @@ import { test as base } from "@playwright/test";
 import { WebActions } from "../../core/webactions/webActions";
 import { createContext } from "../shared/contextFactory";
 import { getExampleConfig } from "../../config/environments";
+import { FooterPage } from "../../pageObjectsManagers/example/footer/footer.page";
 import { HomePagePage } from "../../pageObjectsManagers/example/homePage/homePage.page";
 import { CinemaBookingPage } from "../../pageObjectsManagers/example/cinemaBooking/cinemaBooking.page";
 
@@ -24,6 +25,8 @@ type ExampleFixtures = {
   webActions: WebActions;
   /** Home page Page Object */
   homePage: HomePagePage;
+  /** Footer Page Object */
+  footer: FooterPage;
   /** Cinema booking Page Object */
   cinemaBooking: CinemaBookingPage;
 };
@@ -57,6 +60,11 @@ export const test = base.extend<ExampleFixtures>({
   homePage: async ({ page }, use) => {
     const homePage = new HomePagePage(page);
     await use(homePage);
+  },
+
+  footer: async ({ page }, use) => {
+    const footer = new FooterPage(page);
+    await use(footer);
   },
 
   cinemaBooking: async ({ page }, use) => {
