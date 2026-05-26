@@ -9,6 +9,7 @@ import { test as base } from "@playwright/test";
 import { WebActions } from "../../core/webactions/webActions";
 import { createContext } from "../shared/contextFactory";
 import { getExampleConfig } from "../../config/environments";
+import { AtencionAlClientePage } from "../../pageObjectsManagers/spain/atencionAlCliente/atencionAlCliente.page";
 import { BonosPage } from "../../pageObjectsManagers/spain/bonos/bonos.page";
 import { CinesPage } from "../../pageObjectsManagers/spain/cines/cines.page";
 import { CinesaOasizPage } from "../../pageObjectsManagers/spain/cinesaOasiz/cinesaOasiz.page";
@@ -24,6 +25,7 @@ import { RegistratePage } from "../../pageObjectsManagers/spain/registrate/regis
 
 type SpainFixtures = {
   webActions: WebActions;
+  atencionAlCliente: AtencionAlClientePage;
   homePage: HomePagePage;
   cines: CinesPage;
   cinesaOasiz: CinesaOasizPage;
@@ -57,6 +59,10 @@ export const test = base.extend<SpainFixtures>({
 
   webActions: async ({ page }, use) => {
     await use(new WebActions(page));
+  },
+
+  atencionAlCliente: async ({ page }, use) => {
+    await use(new AtencionAlClientePage(page));
   },
 
   homePage: async ({ page }, use) => {
