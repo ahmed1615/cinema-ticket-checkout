@@ -75,7 +75,7 @@ export default defineConfig({
       testDir: "./tests/example",
       use: {
         ...devices["Desktop Chrome"],
-        baseURL: process.env.BASE_URL || "https://playwright.dev",
+        baseURL: process.env.BASE_URL || "https://preprod-web.ocgtest.es/",
       },
     },
 

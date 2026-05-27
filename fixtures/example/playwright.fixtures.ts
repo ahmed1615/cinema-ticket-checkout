@@ -19,6 +19,8 @@ import { getExampleConfig } from "../../config/environments";
 import { FooterPage } from "../../pageObjectsManagers/example/footer/footer.page";
 import { HomePagePage } from "../../pageObjectsManagers/example/homePage/homePage.page";
 import { CinemaBookingPage } from "../../pageObjectsManagers/example/cinemaBooking/cinemaBooking.page";
+import { SeatPickerPage } from "@pageObjects/spain/elegirAsiento/seatPicker.page";
+import { PromocionesPage } from "@pageObjects/spain/promociones/promociones.page";
 
 type ExampleFixtures = {
   /** Raw WebActions wrapper — inject when you need low-level browser control */
@@ -29,6 +31,10 @@ type ExampleFixtures = {
   footer: FooterPage;
   /** Cinema booking Page Object */
   cinemaBooking: CinemaBookingPage;
+  /** Seat picker Page Object */
+  seatPicker: SeatPickerPage;
+  /** Promotions page Page Object */
+  promotionsPage: PromocionesPage;
 };
 
 export const test = base.extend<ExampleFixtures>({
@@ -81,6 +87,16 @@ export const test = base.extend<ExampleFixtures>({
     const cinemaBooking = new CinemaBookingPage(page);
     await use(cinemaBooking);
   },
+
+  seatPicker: async ({ page }, use) => {
+    const seatPicker = new SeatPickerPage(page);
+    await use(seatPicker);
+  },
+
+  promotionsPage: async ({ page }, use) => {
+    const promotionsPage = new PromocionesPage(page);
+    await use(promotionsPage);
+  }
 });
 
 export { expect } from "@playwright/test";

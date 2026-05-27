@@ -44,7 +44,7 @@ export interface EnvironmentConfig {
  */
 export const exampleEnvironments = {
   production: {
-    baseUrl: "https://playwright.dev",
+    baseUrl: "https://odeon.co.uk/",
     region: "en",
     locale: "en-US",
     timeouts: {
@@ -153,7 +153,7 @@ export type ExampleEnvironment = keyof typeof exampleEnvironments;
 export function getExampleConfig(env?: string): EnvironmentConfig {
   const currentEnv = (env ||
     process.env.TEST_ENV ||
-    "production") as ExampleEnvironment;
+    "preprod") as ExampleEnvironment;
 
   if (!(currentEnv in exampleEnvironments)) {
     const validEnvs = Object.keys(exampleEnvironments).join(", ");

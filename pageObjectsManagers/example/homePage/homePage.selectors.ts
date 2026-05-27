@@ -66,9 +66,9 @@ export const homePageSelectors: HomePageSelectors = {
   versionBadge: '.navbar__item[href*="/versions"]',
   footer: "footer",
   quickNavigatorDateButton:
-    '#v-quick-navigator-dropdown__screening-date-input-button',
+    "#v-quick-navigator-dropdown__screening-date-input-button",
   quickNavigatorSessionsButton:
-    '#v-quick-navigator-dropdown__showtime-input-button',
+    "#v-quick-navigator-dropdown__showtime-input-button",
   quickNavigatorBuyTicketsButton:
     'button[id*="buy-tickets"], button:has-text("Comprar entradas")',
   quickNavigatorSelectMovieCinemaMessage:
