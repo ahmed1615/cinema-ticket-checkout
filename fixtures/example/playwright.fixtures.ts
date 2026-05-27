@@ -78,16 +78,6 @@ export const test = base.extend<ExampleFixtures>({
     await use(cinemaBooking);
   },
 
-  footer: async ({ page }, use) => {
-    const footer = new FooterPage(page);
-    await use(footer);
-  },
-
-  cinemaBooking: async ({ page }, use) => {
-    const cinemaBooking = new CinemaBookingPage(page);
-    await use(cinemaBooking);
-  },
-
   seatPicker: async ({ page }, use) => {
     const seatPicker = new SeatPickerPage(page);
     await use(seatPicker);
