@@ -10,6 +10,12 @@ export class ExperienciasPage {
     this.webActions = new WebActions(page);
   }
 
+  async navigateToExperiencias(): Promise<void> {
+    await allure.step("[NAV] Navigate to Experiencias page", async () => {
+      await this.webActions.navigateTo("/experiencias/");
+    });
+  }
+
   async waitForLoaded(): Promise<void> {
     await allure.step("[WAIT] Experiencias section is visible", async () => {
       await this.webActions.waitForVisible(
