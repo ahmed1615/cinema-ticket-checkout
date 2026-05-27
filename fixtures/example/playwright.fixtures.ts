@@ -87,6 +87,6 @@ export const test = base.extend<ExampleFixtures>({
     const promotionsPage = new PromocionesPage(page);
     await use(promotionsPage);
   }
-});
+}); 
 
 export { expect } from "@playwright/test";
