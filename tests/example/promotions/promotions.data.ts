@@ -32,6 +32,9 @@ export interface PromotionsPageData {
 
   /** Expected number of filter options */
   expectedFilterCount: number;
+
+  /** Valid date formats accepted for offer expiry dates */
+  expiryDateFormats: RegExp[];
 }
 
 /**
@@ -40,16 +43,12 @@ export interface PromotionsPageData {
  * @param env - Optional environment override
  * @returns PromotionsPageData
  *
- * @example
- * ```typescript
- * const data = getPromotionsPageData();
- * ```
  */
 export function getPromotionsPageData(env?: string): PromotionsPageData {
   const { home } = getExampleUrls(env);
 
   return {
-    url: home,
+    url: new URL("promociones", home).toString(),
 
     minOffersExpected: 1,
 
@@ -64,5 +63,11 @@ export function getPromotionsPageData(env?: string): PromotionsPageData {
     hasFilters: true,
 
     expectedFilterCount: 3,
+
+    expiryDateFormats: [
+      /\b\d{1,2}\/\d{1,2}\/\d{2,4}\b/,
+      /\b\d{1,2}-\d{1,2}-\d{2,4}\b/,
+      /\b\d{1,2}\s+de\s+[a-zA-Z]+\s+de\s+\d{4}\b/i,
+    ],
   };
 }
