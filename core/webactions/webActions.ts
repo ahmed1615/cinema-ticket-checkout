@@ -182,7 +182,7 @@ export class WebActions {
     const urlPath = this.extractPath(url);
 
     await step(`[NAV] Goto | URL=${urlPath} | Env=${env}`, async () => {
-      await this.page.goto(url, { waitUntil: "domcontentloaded" });
+      await this.page.goto(url, { waitUntil: "networkidle" });
     });
   }
 

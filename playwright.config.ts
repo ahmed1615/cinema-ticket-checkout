@@ -79,6 +79,29 @@ export default defineConfig({
       },
     },
 
+    // ─── UK Authentication Setup ──────────────────────────────────
+    {
+      name: "UK Auth Setup",
+      testDir: "./tests/uk",
+      testMatch: ["**/auth.setup.spec.ts"],
+      use: {
+        ...devices["Desktop Chrome"],
+        baseURL: process.env.BASE_URL || "https://stage-web.ocgtest.uk/",
+        headless: false,
+      },
+    },
+
+    {
+      name: "UK Tests",
+      testDir: "./tests/uk",
+      testIgnore: ["**/auth.setup.spec.ts"],
+      use: {
+        ...devices["Desktop Chrome"],
+        baseURL: process.env.BASE_URL || "https://stage-web.ocgtest.uk/",
+        storageState: "tests/uk/state/uk-auth.json",
+      },
+    },
+
     // ─── Add more platforms here ──────────────────────────────────
     // {
     //   name: 'My App — Staging',

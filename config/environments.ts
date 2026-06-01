@@ -89,7 +89,22 @@ export const exampleEnvironments = {
     },
   },
   preprodUK: {
-    baseUrl: "https://preprod-web.ocgtest.uk/", //we don't have acess so far
+    baseUrl: "https://preprod-web.ocgtest.uk/", // we don't have access yet
+    region: "en",
+    locale: "en-GB",
+    timeouts: {
+      pageLoad: 30000,
+      element: 10000,
+      modal: 15000,
+    },
+    features: {
+      analytics: false,
+      promotionalModals: false,
+      cookieBanners: true,
+    },
+  },
+  stageUK: {
+    baseUrl: "https://stage-web.ocgtest.uk/",
     region: "en",
     locale: "en-GB",
     timeouts: {
