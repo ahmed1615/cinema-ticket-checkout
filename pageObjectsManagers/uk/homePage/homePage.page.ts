@@ -238,6 +238,20 @@ export class HomePagePage {
     });
   }
 
+  async gotoCinemas(): Promise<void> {
+    await allure.step("[NAV] Go to Cinemas", async () => {
+      await this.webActions.waitForVisible(
+        homePageSelectors.cinemasNavLink,
+        20000,
+        "cinemasNavLink",
+      );
+      await this.webActions.click(
+        homePageSelectors.cinemasNavLink,
+        "cinemasNavLink",
+      );
+    });
+  }
+
   async isFooterVisible(): Promise<boolean> {
     return await allure.step("[WAIT] Check footer visibility", async () => {
       return await this.webActions.isVisible(homePageSelectors.footer);

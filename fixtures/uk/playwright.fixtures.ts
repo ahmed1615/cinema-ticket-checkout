@@ -14,6 +14,7 @@ import { test as base, expect } from "@playwright/test";
 import { WebActions } from "../../core/webactions/webActions";
 import { createContext } from "../shared/contextFactory";
 import { HomePagePage } from "../../pageObjectsManagers/uk/homePage/homePage.page";
+import { CinemasPage } from "../../pageObjectsManagers/uk/cinemas/cinemas.page";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const STORAGE_STATE_PATH = path.resolve(__dirname, "../../tests/uk/state/uk-auth.json");
@@ -22,6 +23,7 @@ const BASE_URL = "https://stage-web.ocgtest.uk/";
 type UkFixtures = {
   webActions: WebActions;
   homePage: HomePagePage;
+  cinemas: CinemasPage;
 };
 
 export const test = base.extend<UkFixtures>({
@@ -52,6 +54,11 @@ export const test = base.extend<UkFixtures>({
   homePage: async ({ page }, use) => {
     const homePage = new HomePagePage(page);
     await use(homePage);
+  },
+
+  cinemas: async ({ page }, use) => {
+    const cinemas = new CinemasPage(page);
+    await use(cinemas);
   },
 });
 

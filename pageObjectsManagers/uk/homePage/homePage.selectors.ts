@@ -9,6 +9,7 @@ export interface HomePageSelectors {
   root: string;
   helloThereHeading: string;
   topFilmsSection: string;
+  cinemasNavLink: string;
   bookAFilmSection: string;
   selectCinemaButton: string;
   selectFilmButton: string;
@@ -22,6 +23,7 @@ export const homePageSelectors: HomePageSelectors = {
   root: '#root.UK',
   helloThereHeading: 'h2:has-text("Hello There")',
   topFilmsSection: 'h2:has-text("Top Films")',
+  cinemasNavLink: 'a:has-text("Cinemas")',
   bookAFilmSection: 'div.v-quick-navigator',
   selectCinemaButton: 'button:has-text("Select a cinema")',
   selectFilmButton: 'button:has-text("Select a film")',
