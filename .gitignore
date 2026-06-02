@@ -38,3 +38,6 @@ Thumbs.db
 # IDE
 .idea/
 .vscode/settings.json
+
+# Data sensible
+.tests/uk/state/uk-auth.json
