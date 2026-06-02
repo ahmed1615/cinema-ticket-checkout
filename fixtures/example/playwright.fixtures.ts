@@ -19,7 +19,8 @@ import { getExampleConfig } from "../../config/environments";
 import { FooterPage } from "../../pageObjectsManagers/example/footer/footer.page";
 import { HomePagePage } from "../../pageObjectsManagers/example/homePage/homePage.page";
 import { CinemaBookingPage } from "../../pageObjectsManagers/example/cinemaBooking/cinemaBooking.page";
-import { SeatPickerPage } from "@pageObjects/spain/elegirAsiento/seatPicker.page";
+import { SeatPickerPage } from "@pageObjects/spain/booking/elegirAsiento/seatPicker.page";
+import { ExperienciasPage } from "@pageObjects/spain/experiencias/experiencias.page";
 import { PromocionesPage } from "@pageObjects/spain/promociones/promociones.page";
 
 type ExampleFixtures = {
@@ -33,6 +34,8 @@ type ExampleFixtures = {
   cinemaBooking: CinemaBookingPage;
   /** Seat picker Page Object */
   seatPicker: SeatPickerPage;
+  /** Experiencias page Page Object */
+  experienciasPage: ExperienciasPage;
   /** Promotions page Page Object */
   promotionsPage: PromocionesPage;
 };
@@ -81,6 +84,11 @@ export const test = base.extend<ExampleFixtures>({
   seatPicker: async ({ page }, use) => {
     const seatPicker = new SeatPickerPage(page);
     await use(seatPicker);
+  },
+
+  experienciasPage: async ({ page }, use) => {
+    const experienciasPage = new ExperienciasPage(page);
+    await use(experienciasPage);
   },
 
   promotionsPage: async ({ page }, use) => {

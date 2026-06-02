@@ -1,0 +1,141 @@
+{
+  "cookies": [
+    {
+      "name": "CF_AppSession",
+      "value": "6c598c3a93064e48",
+      "domain": "stage-web.ocgtest.uk",
+      "path": "/",
+      "expires": 1780479546.372864,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "5pFayLjqycp8YjA1CrrJ79V9yavz7G73_GFPoKuKZR0-1780393144.5812533-1.0.1.1-F4lTEV.f1wLV2_LF.wOwrRsE5zqeXQAi4ZQDXvr.Np_laEMma1Tct3lPiHF0WFRf6I9.n5IxZGj8EDMZ0JqXDH5OWWAf9oxRp2WYVamOde1SqDoFSPOJcdm88MSdiRxT",
+      "domain": ".ocgtest.uk",
+      "path": "/",
+      "expires": 1780394946.373028,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJhdWQiOlsiMmI0NmZjYjIyZDRmMTQyOWI0M2MyNWZjYzU4NzI0MzhhNzhmNWJmNjM1ZTJkNzA3NjgyYTk3Y2Q5ZGE2MGY0OSJdLCJlbWFpbCI6ImwubW9yZW5Ab2Rlb24uY29tIiwiYWNjb3VudF9pZCI6IjdjMDVjOWEwMDYyODY5YzAyMzBiMGY1M2I1ZTBjOWUxIiwiZXhwIjoxNzgxNjAyNzcwLCJpYXQiOjE3ODAzOTMxNzAsIm5iZiI6MTc4MDM5MzE3MCwiaXNzIjoiaHR0cHM6Ly9vZGVvbi5jbG91ZGZsYXJlYWNjZXNzLmNvbSIsInN1YiI6IjkxYjExMjJlLTJjNDYtNTU1Ny04Nzc2LTIzZjk3MTE4MDQzYyIsImlkZW50aXR5Ijp7ImVtYWlsIjoibC5tb3JlbkBvZGVvbi5jb20iLCJhbXIiOlsib25ldGltZXBpbiJdLCJpZHAiOnsiaWQiOiJhMWNiZTQxZS1hYjk3LTRlYTMtOGMxOS00NDBlODdlZjE0YzYiLCJ0eXBlIjoib25ldGltZXBpbiJ9LCJnZW8iOnsiY291bnRyeSI6IkdCIn0sInVzZXJfdXVpZCI6IjkxYjExMjJlLTJjNDYtNTU1Ny04Nzc2LTIzZjk3MTE4MDQzYyIsImFjY291bnRfaWQiOiI3YzA1YzlhMDA2Mjg2OWMwMjMwYjBmNTNiNWUwYzllMSIsImlhdCI6MTc4MDM5MzE3MCwiaXAiOiI4Mi4yOS45Ny44IiwiYXV0aF9zdGF0dXMiOiJOT05FIiwiY29tbW9uX25hbWUiOiIiLCJzZXJ2aWNlX3Rva2VuX2lkIjoiIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImRldmljZV9pZCI6IiIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOnRydWUsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInZlcnNpb24iOjJ9LCJ0eXBlIjoib3JnIiwiaWRlbnRpdHlfbm9uY2UiOiJZOHFNZkZ6ak5pTkloRmlUIn0.mgOCQi0k549xnH1_npWK7QUB-TtFyWa5mwobUVvLqDIubPGLp0FxtA63xsJkEewqX0EJcfd1YGsh7PSOGHy-oa3nlznlnmBmZzyAAibLYRtrvW5MMawnj6zzh3fD6l1WaPwHefSYcrp-19iaeWt1MZpAmtIfNJPBD2Ybz4nrU_zkqoGEEwCRId-A_Q20MH9Syp2IUxZAzSiXNbbbcjaIPSAF9uRkgKVdDsSr3UxUADYmar-gTlUa5kFdXxaSoprAE4iaCW1Gi30BQZqvYB_n77bcQxye3jT36V1oGoP90RaI5RbWqzaEMEhKgTBRUSadkVjL3S-H6cQntzZTdWULpQ",
+      "domain": "odeon.cloudflareaccess.com",
+      "path": "/",
+      "expires": 1781602773.148206,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_Device",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJ0eXBlIjoidHJ1c3RlZF9kZXZpY2UiLCJpc3MiOiJodHRwczovL29kZW9uLmNsb3VkZmxhcmVhY2Nlc3MuY29tIiwiaWF0IjoxNzgwMzkzMTcwLCJleHAiOjE3ODI5ODUxNzAsImp0aSI6IlEyMDk3d0ZRQXFiQ1R6VHNEZDNUbUtDUERGMTdqSkNMIiwiZW1haWxzIjpbImwubW9yZW5Ab2Rlb24uY29tIl19.LKvN-0iI0Dh_wUwBc88HYoGZTsNdPK79AqRABAMbJI56pGn0pt4dCWiBLntWi_tgZ--a0ki68_MsmTyAWHt-D-zZVUQseb59mpBlEy7NNU3LlPRwzcErFJhAtHjGL3rC7Xto2n6f1D3LnnuDQrPuFIgdFjfyc4lJzvOW-pHnVmjgGZ90UBwBS5-h8WZGHpzMoVSuaRKk5PszIsd7eMXKO5DVjCT7sYRhq2mDyIDVvVAQ3cLtjGWcrhLTQDfBz9wIrXEHVhNWnygJ-R1dCPo3QTVZ34ZudShPZV05DmU1Eh_XrNoleQadg0syiWnOKr2cJFf1YIbRbzw6UFZIfsd-6A",
+      "domain": "odeon.cloudflareaccess.com",
+      "path": "/",
+      "expires": 1782985173.148299,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "CF_Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJhdWQiOlsiYmY3Y2U5NDk0MTkyNzQ2OGYyYzU1MmNiMzBmYmY4ZDNkNGZiNGJjZGJmYjJhMWU4ODc5YjYwNDBhYjkxN2JlNCJdLCJlbWFpbCI6ImwubW9yZW5Ab2Rlb24uY29tIiwiZXhwIjoxNzgxNjAyNzcwLCJpYXQiOjE3ODAzOTMxNzAsIm5iZiI6MTc4MDM5MzE3MCwiaXNzIjoiaHR0cHM6Ly9vZGVvbi5jbG91ZGZsYXJlYWNjZXNzLmNvbSIsInR5cGUiOiJhcHAiLCJpZGVudGl0eV9ub25jZSI6Ilk4cU1mRnpqTmlOSWhGaVQiLCJzdWIiOiI5MWIxMTIyZS0yYzQ2LTU1NTctODc3Ni0yM2Y5NzExODA0M2MiLCJjb3VudHJ5IjoiR0IiLCJwb2xpY3lfaWQiOiI5YzJlNGU5Zi03ODQ0LTQ4ZWEtYTU1ZS1mMWYyNGNjYTlhMzAifQ.JaYfoSMN2kIH4MiQOkEbhenCONtxR7zktR-Z73bBk0mYMm9mJyPeinXXRPU6EoTw9r255Qgx3uOYsmeXncNIZdHV04q3kl3Zi7LSZ-ZjYbEhqFUW3wECibbeYWHmMPT-7UP9RGHqOSTNNd_WXu1jmgQp2eO0E8sPzZSRJs--Jj85LKfex8LjIhHmmszDV8fv7YCQ5X2F3v-Rue-NxEZq_Uge7Vg_CFRCWYQWKClzYMxvK7AzfNFDmRnAX-wxTgTUsJ3DCUrpxh8JyE8x_1M30-1B2Mgmw8g92WBhYhbVdao4GqsOnwWZUbVfBx6nTk6KiyGr1c5-qm1Vf6QfZnb42g",
+      "domain": "stage-web.ocgtest.ie",
+      "path": "/",
+      "expires": 1781602772.210483,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "BSSGKmFIFfF1KWemWArjLvahr2K9kyGR0elRsCbYL9A-1780393172.3200543-1.0.1.1-HJcz_lBJ_3S8z7Jmf5k7f6mOvvOprPIKAGDAo6trW4BsqppABUUWABGCKsiBiVeLYGwjaWuR1SRQewI8GG_Ei_yj4k7k274LoMN33Bpz5zGRkJbqSs0x35Pwiks32nFZ",
+      "domain": ".ocgtest.ie",
+      "path": "/",
+      "expires": 1780394974.210567,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJhdWQiOlsiYmY3Y2U5NDk0MTkyNzQ2OGYyYzU1MmNiMzBmYmY4ZDNkNGZiNGJjZGJmYjJhMWU4ODc5YjYwNDBhYjkxN2JlNCJdLCJlbWFpbCI6ImwubW9yZW5Ab2Rlb24uY29tIiwiZXhwIjoxNzgxNjAyNzcwLCJpYXQiOjE3ODAzOTMxNzAsIm5iZiI6MTc4MDM5MzE3MCwiaXNzIjoiaHR0cHM6Ly9vZGVvbi5jbG91ZGZsYXJlYWNjZXNzLmNvbSIsInR5cGUiOiJhcHAiLCJpZGVudGl0eV9ub25jZSI6Ilk4cU1mRnpqTmlOSWhGaVQiLCJzdWIiOiI5MWIxMTIyZS0yYzQ2LTU1NTctODc3Ni0yM2Y5NzExODA0M2MiLCJjb3VudHJ5IjoiR0IiLCJwb2xpY3lfaWQiOiI5YzJlNGU5Zi03ODQ0LTQ4ZWEtYTU1ZS1mMWYyNGNjYTlhMzAifQ.JaYfoSMN2kIH4MiQOkEbhenCONtxR7zktR-Z73bBk0mYMm9mJyPeinXXRPU6EoTw9r255Qgx3uOYsmeXncNIZdHV04q3kl3Zi7LSZ-ZjYbEhqFUW3wECibbeYWHmMPT-7UP9RGHqOSTNNd_WXu1jmgQp2eO0E8sPzZSRJs--Jj85LKfex8LjIhHmmszDV8fv7YCQ5X2F3v-Rue-NxEZq_Uge7Vg_CFRCWYQWKClzYMxvK7AzfNFDmRnAX-wxTgTUsJ3DCUrpxh8JyE8x_1M30-1B2Mgmw8g92WBhYhbVdao4GqsOnwWZUbVfBx6nTk6KiyGr1c5-qm1Vf6QfZnb42g",
+      "domain": "lab-web.ocgtest.uk",
+      "path": "/",
+      "expires": 1781602772.314018,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJhdWQiOlsiYmY3Y2U5NDk0MTkyNzQ2OGYyYzU1MmNiMzBmYmY4ZDNkNGZiNGJjZGJmYjJhMWU4ODc5YjYwNDBhYjkxN2JlNCJdLCJlbWFpbCI6ImwubW9yZW5Ab2Rlb24uY29tIiwiZXhwIjoxNzgxNjAyNzcwLCJpYXQiOjE3ODAzOTMxNzAsIm5iZiI6MTc4MDM5MzE3MCwiaXNzIjoiaHR0cHM6Ly9vZGVvbi5jbG91ZGZsYXJlYWNjZXNzLmNvbSIsInR5cGUiOiJhcHAiLCJpZGVudGl0eV9ub25jZSI6Ilk4cU1mRnpqTmlOSWhGaVQiLCJzdWIiOiI5MWIxMTIyZS0yYzQ2LTU1NTctODc3Ni0yM2Y5NzExODA0M2MiLCJjb3VudHJ5IjoiR0IiLCJwb2xpY3lfaWQiOiI5YzJlNGU5Zi03ODQ0LTQ4ZWEtYTU1ZS1mMWYyNGNjYTlhMzAifQ.JaYfoSMN2kIH4MiQOkEbhenCONtxR7zktR-Z73bBk0mYMm9mJyPeinXXRPU6EoTw9r255Qgx3uOYsmeXncNIZdHV04q3kl3Zi7LSZ-ZjYbEhqFUW3wECibbeYWHmMPT-7UP9RGHqOSTNNd_WXu1jmgQp2eO0E8sPzZSRJs--Jj85LKfex8LjIhHmmszDV8fv7YCQ5X2F3v-Rue-NxEZq_Uge7Vg_CFRCWYQWKClzYMxvK7AzfNFDmRnAX-wxTgTUsJ3DCUrpxh8JyE8x_1M30-1B2Mgmw8g92WBhYhbVdao4GqsOnwWZUbVfBx6nTk6KiyGr1c5-qm1Vf6QfZnb42g",
+      "domain": "lab-web.ocgtest.ie",
+      "path": "/",
+      "expires": 1781602771.806116,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CF_Authorization",
+      "value": "eyJhbGciOiJSUzI1NiIsImtpZCI6IjY2ZmIwYzJmOWE1NDBiZjQ0MzY5NWFjYTBkZWQyMTk5ODg1NzA5NTVmOWQ1ODA3Y2Q4ZTRlNGFlMWY0YmRhOGUifQ.eyJhdWQiOlsiYmY3Y2U5NDk0MTkyNzQ2OGYyYzU1MmNiMzBmYmY4ZDNkNGZiNGJjZGJmYjJhMWU4ODc5YjYwNDBhYjkxN2JlNCJdLCJlbWFpbCI6ImwubW9yZW5Ab2Rlb24uY29tIiwiZXhwIjoxNzgxNjAyNzcwLCJpYXQiOjE3ODAzOTMxNzAsIm5iZiI6MTc4MDM5MzE3MCwiaXNzIjoiaHR0cHM6Ly9vZGVvbi5jbG91ZGZsYXJlYWNjZXNzLmNvbSIsInR5cGUiOiJhcHAiLCJpZGVudGl0eV9ub25jZSI6Ilk4cU1mRnpqTmlOSWhGaVQiLCJzdWIiOiI5MWIxMTIyZS0yYzQ2LTU1NTctODc3Ni0yM2Y5NzExODA0M2MiLCJjb3VudHJ5IjoiR0IiLCJwb2xpY3lfaWQiOiI5YzJlNGU5Zi03ODQ0LTQ4ZWEtYTU1ZS1mMWYyNGNjYTlhMzAifQ.JaYfoSMN2kIH4MiQOkEbhenCONtxR7zktR-Z73bBk0mYMm9mJyPeinXXRPU6EoTw9r255Qgx3uOYsmeXncNIZdHV04q3kl3Zi7LSZ-ZjYbEhqFUW3wECibbeYWHmMPT-7UP9RGHqOSTNNd_WXu1jmgQp2eO0E8sPzZSRJs--Jj85LKfex8LjIhHmmszDV8fv7YCQ5X2F3v-Rue-NxEZq_Uge7Vg_CFRCWYQWKClzYMxvK7AzfNFDmRnAX-wxTgTUsJ3DCUrpxh8JyE8x_1M30-1B2Mgmw8g92WBhYhbVdao4GqsOnwWZUbVfBx6nTk6KiyGr1c5-qm1Vf6QfZnb42g",
+      "domain": "stage-web.ocgtest.uk",
+      "path": "/",
+      "expires": 1781602772.129225,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://stage-web.ocgtest.uk",
+      "localStorage": [
+        {
+          "name": "VistaOmnichannelComponents::notification-domain-store",
+          "value": "{\"json\":{\"userAcceptedCookiesAt\":null},\"meta\":{\"values\":{\"userAcceptedCookiesAt\":[\"undefined\"]}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::version-number",
+          "value": "15.0.0"
+        },
+        {
+          "name": "VistaOmnichannelComponents::sales-data-domain-store",
+          "value": "{\"json\":{\"ticketPricesByShowtimeId\":{},\"ticketTypesById\":{},\"itemProfilesBySiteId\":{},\"itemProfileForGiftShop\":{\"loadingState\":\"NotLoaded\"},\"itemAvailabilitiesBySiteId\":{},\"itemAvailabilitiesByItemId\":{},\"itemAvailabilitiesForGiftShop\":{\"loadingState\":\"NotLoaded\"},\"discountAvailabilitiesByDiscountId\":{\"loadingState\":\"NotLoaded\"},\"discountsById\":{},\"sellableItemsForSiteByHopk\":{},\"itemsById\":{},\"itemModifierGroupsById\":{},\"subscriptionBillingOptionsById\":{\"loadingState\":\"NotLoaded\"},\"availableHoursById\":{}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::seating-domain-store",
+          "value": "{\"json\":{\"areaCategories\":{},\"seatLayouts\":{},\"seatAvailabilities\":{},\"seatAvailabilityPreviews\":{}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::preferred-cinema-prompt",
+          "value": "{\"json\":{\"viewed\":false}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::loyalty-domain-store",
+          "value": "{\"json\":{\"balanceTypesById\":{},\"clubsById\":{},\"clubLevelsById\":{},\"customPreferencesById\":{},\"educationLevelsById\":{},\"emailAvailability\":null,\"filmsById\":{},\"friendConfiguration\":{\"loadingState\":\"NotLoaded\"},\"genresById\":{},\"interestsById\":{},\"interestContactMethodsById\":{},\"itemsById\":{},\"masterData\":{\"loadingState\":\"NotLoaded\"},\"memberHash\":null,\"memberPhotoRequirements\":{\"loadingState\":\"NotLoaded\"},\"memberRewards\":{\"loadingState\":\"NotLoaded\"},\"memberWatchlistFilmsById\":{\"loadingState\":\"NotLoaded\"},\"occupationsById\":{},\"rewardsById\":{},\"showtimesById\":{},\"sitesById\":{},\"subscriptionsById\":{},\"ticketTypesById\":{}},\"meta\":{\"values\":{\"emailAvailability\":[\"undefined\"],\"memberHash\":[\"undefined\"]}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::commit-id",
+          "value": "72f3d22f13"
+        },
+        {
+          "name": "VistaOmnichannelComponents::subscription-promo-voucher-applied",
+          "value": "{\"json\":{\"hasAppliedVoucher\":null},\"meta\":{\"values\":{\"hasAppliedVoucher\":[\"undefined\"]}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::browsing-domain-store",
+          "value": "{\"json\":{\"allSiteIds\":{\"loadingState\":\"Loading\"},\"sitesById\":{},\"selectedSiteIds\":[],\"filmsById\":{},\"allFilmIds\":{\"loadingState\":\"NotLoaded\"},\"filmIdsBySiteId\":{},\"allFilmAvailabilities\":{\"loadingState\":\"NotLoaded\"},\"filmAvailabilitiesBySiteId\":{},\"filmAvailabilitiesByQuery\":{},\"filmAdvanceBookingRulesById\":{},\"castAndCrewMembersById\":{},\"genresById\":{},\"censorRatingsById\":{},\"showtimesById\":{},\"showtimeIdsForQueryByBusinessDate\":{},\"showtimeIdsByScreenId\":{},\"showtimeIdsForEventBySite\":{},\"attributesById\":{},\"filmScreeningDatesForQuery\":{},\"screensById\":{},\"trailerUrlsByFilmId\":{},\"eventIdsForAllEvents\":{\"loadingState\":\"NotLoaded\"},\"eventsById\":{}}}"
+        },
+        {
+          "name": "VistaOmnichannelComponents::payment-domain-store",
+          "value": "{\"json\":{\"paymentMethodsForQuery\":{}}}"
+        }
+      ]
+    }
+  ]
+}

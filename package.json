@@ -4,7 +4,6 @@
   "description": "Fork-ready Playwright test automation framework with layered architecture, Allure 2 reporting, and AI-assisted development tooling.",
   "type": "module",
   "scripts": {
-    "_____DEVELOPMENT_____": "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
     "typecheck": "tsc --noEmit",
     "typecheck:watch": "tsc --noEmit --watch",
     "lint": "eslint . --ext .ts,.js",
